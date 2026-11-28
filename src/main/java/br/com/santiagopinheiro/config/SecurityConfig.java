@@ -42,7 +42,7 @@ public class SecurityConfig {
             	    .loginProcessingUrl("/login")
             	    .usernameParameter("username")
             	    .passwordParameter("password")
-            	    .defaultSuccessUrl("/home", true)
+            	    .defaultSuccessUrl("/meuconsorcio", true)
             	    .failureUrl("/index?error")
             	    .permitAll()
             	)
